@@ -1,19 +1,20 @@
-Permasalahan yang saya temukan pada project buku alamat menggunakan Angular
-1. aktifin terlebih dahulu cmd kalian, bisa di cek di controll panel
+Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsional dasar CRUD (Create, Read, Update, Delete) data. Aplikasi Buku Alamat tersimpan dalam perangkat lokal dan dijalankan melalui aplikasi browser yang tersedia (Chrome, Mozila, Safari). Aplikasi tersebut akan berkomunikasi dengan data yang tersedia pada server melalui aplikasi PHP.
+1. Pembuatan desain UI seperti tampilan adalah menggunakan komponen-komponen pada Material Desain. Pada kasus ini kita belum menggunakan skema otentikasi. Artinya, pengguna tidak memerlukan login terlebih dahulu untuk dapat menggunakan aplikasi.
+2. aktifin terlebih dahulu cmd kalian, bisa di cek di controll panel
 ![WhatsApp Image 2020-04-06 at 02 45 43](https://user-images.githubusercontent.com/62318770/79413872-007bfb00-7f5e-11ea-96e3-6dc3691db818.jpeg)
-2. Memulai Angular
+3. Memulai Angular
 ![WhatsApp Image 2020-04-06 at 04 36 37](https://user-images.githubusercontent.com/62318770/79415038-21921b00-7f61-11ea-8fdc-d2e72010fbfc.jpeg)
-3. Tampilan Angular
+4. Tampilan Angular
 ![WhatsApp Image 2020-04-06 at 04 37 45](https://user-images.githubusercontent.com/62318770/79415157-6e75f180-7f61-11ea-83c2-01d14572b953.jpeg)
-4. Memasang Template
+5. Memasang Template
 ![WhatsApp Image 2020-04-06 at 04 57 00](https://user-images.githubusercontent.com/62318770/79418170-c5cb9000-7f68-11ea-8afe-ffb1e3db7d64.jpeg)
-5. Memasukkan modul komponen Material Desain kedalam modul app.module.ts
+6. Memasukkan modul komponen Material Desain kedalam modul app.module.ts
 ![1 1](https://user-images.githubusercontent.com/62318770/79446760-a433ce00-7f93-11ea-88a7-2ae745e2671c.PNG)
-6. Memasukkan komponen desain pada app.component.html
+7. Memasukkan komponen desain pada app.component.html
 ![2 1](https://user-images.githubusercontent.com/62318770/79447910-6f287b00-7f95-11ea-93c3-5b838c8ca403.PNG)
-5. error pada app.module.ts dupliket
+8. error pada app.module.ts dupliket
 ![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79433893-87db6580-7f82-11ea-82e8-3025e7ceb79f.jpeg)
-6. BuatAlamat bukan tambah alamat
+9. BuatAlamat bukan tambah alamat
 ![WhatsApp Image 2020-04-08 at 04 53 11](https://user-images.githubusercontent.com/62318770/79434250-ef91b080-7f82-11ea-8f16-af8d4c440813.jpeg)
 
 
