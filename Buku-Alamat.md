@@ -8,5 +8,7 @@ Permasalahan yang saya temukan pada project buku alamat menggunakan Angular
 4. Memasang Template
 ![WhatsApp Image 2020-04-06 at 04 57 00](https://user-images.githubusercontent.com/62318770/79418170-c5cb9000-7f68-11ea-8afe-ffb1e3db7d64.jpeg)
 5. error pada app.module.ts dupliket
+![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79433893-87db6580-7f82-11ea-82e8-3025e7ceb79f.jpeg)
+6. b
 
 
