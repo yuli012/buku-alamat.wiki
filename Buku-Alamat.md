@@ -10,6 +10,7 @@ Permasalahan yang saya temukan pada project buku alamat menggunakan Angular
 5. Memasukkan modul komponen Material Desain kedalam modul app.module.ts
 ![1 1](https://user-images.githubusercontent.com/62318770/79446760-a433ce00-7f93-11ea-88a7-2ae745e2671c.PNG)
 6. Memasukkan komponen desain pada app.component.html
+![2 1](https://user-images.githubusercontent.com/62318770/79447910-6f287b00-7f95-11ea-93c3-5b838c8ca403.PNG)
 5. error pada app.module.ts dupliket
 ![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79433893-87db6580-7f82-11ea-82e8-3025e7ceb79f.jpeg)
 6. BuatAlamat bukan tambah alamat
