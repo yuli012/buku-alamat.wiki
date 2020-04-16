@@ -5,4 +5,6 @@ Permasalahan yang saya temukan pada project buku alamat menggunakan Angular
 ![WhatsApp Image 2020-04-06 at 04 36 37](https://user-images.githubusercontent.com/62318770/79415038-21921b00-7f61-11ea-8fdc-d2e72010fbfc.jpeg)
 3.Angular
 ![WhatsApp Image 2020-04-06 at 04 37 45](https://user-images.githubusercontent.com/62318770/79415157-6e75f180-7f61-11ea-83c2-01d14572b953.jpeg)
-4. 
+4.
+![WhatsApp Image 2020-04-06 at 04 57 00](https://user-images.githubusercontent.com/62318770/79418170-c5cb9000-7f68-11ea-8afe-ffb1e3db7d64.jpeg)
+
