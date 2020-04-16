@@ -10,6 +10,7 @@ Permasalahan yang saya temukan pada project buku alamat menggunakan Angular
 5. error pada app.module.ts dupliket
 ![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79433893-87db6580-7f82-11ea-82e8-3025e7ceb79f.jpeg)
 6. BuatAlamat bukan tambah alamat
+![WhatsApp Image 2020-04-08 at 04 53 11](https://user-images.githubusercontent.com/62318770/79434250-ef91b080-7f82-11ea-8f16-af8d4c440813.jpeg)
 
 
 
