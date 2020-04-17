@@ -32,20 +32,19 @@ Membuat List Menu
 ![5 3](https://user-images.githubusercontent.com/62318770/79524681-00d7cd00-8016-11ea-9fb2-6027b782fe75.PNG)
 11. Dialog penambahan alamat
    > Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
-   
+     ![6 2](https://user-images.githubusercontent.com/62318770/79526864-1996b180-801b-11ea-9276-eeef8775466f.PNG)
    > Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.(gitbash)
-
+     ![6 3](https://user-images.githubusercontent.com/62318770/79526868-1ac7de80-801b-11ea-888f-614a12d09abe.PNG)
    > Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
    > Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
-
+     ![6 4](https://user-images.githubusercontent.com/62318770/79526869-1b607500-801b-11ea-919d-f5faead1ee69.PNG)
    > Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
-
+     ![6 5](https://user-images.githubusercontent.com/62318770/79526870-1bf90b80-801b-11ea-873e-d96d77c6f9ee.PNG)
    > Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
-
+     ![6 6](https://user-images.githubusercontent.com/62318770/79526872-1c91a200-801b-11ea-890e-19ad7f36534f.PNG)
    > Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
-
    > Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
-
+     ![6 7](https://user-images.githubusercontent.com/62318770/79526876-1d2a3880-801b-11ea-9af3-775eff236314.PNG)
    > Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
 
 
