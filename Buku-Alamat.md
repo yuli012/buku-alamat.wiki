@@ -33,7 +33,7 @@ Membuat List Menu
 11. Dialog penambahan alamat
    > Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
    
-   > Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
+   > Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.(gitbash)
 
    > Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
 
