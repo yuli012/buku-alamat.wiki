@@ -21,6 +21,13 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
      ![4 2](https://user-images.githubusercontent.com/62318770/79523890-06341800-8014-11ea-8ba4-5b92d0e2b717.PNG)
    > Tambahkan button pada app.component.html didalam Toolbar
      ![4 3](https://user-images.githubusercontent.com/62318770/79523892-06ccae80-8014-11ea-81f2-41384ccd8fd4.PNG)
+10. Membuat Card Daftar alamat
+   > Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+
+   > Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+
+   > Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+
 
 
 
