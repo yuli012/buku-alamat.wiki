@@ -29,7 +29,25 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
    > Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
      ![5 2](https://user-images.githubusercontent.com/62318770/79524506-90c94700-8015-11ea-8c2a-3c89958485ea.PNG)
 Membuat List Menu
+![5 3](https://user-images.githubusercontent.com/62318770/79524681-00d7cd00-8016-11ea-9fb2-6027b782fe75.PNG)
+11. Dialog penambahan alamat
+   > Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+   
+   > Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
 
+   > Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
+
+   > Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+
+   > Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+
+   > Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+
+   > Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+
+   > Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
+
+   > Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
 
 
 
