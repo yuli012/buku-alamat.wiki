@@ -12,8 +12,8 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
 ![1 1](https://user-images.githubusercontent.com/62318770/79446760-a433ce00-7f93-11ea-88a7-2ae745e2671c.PNG)
 7. Memasukkan komponen desain pada app.component.html
 ![2 1](https://user-images.githubusercontent.com/62318770/79447910-6f287b00-7f95-11ea-93c3-5b838c8ca403.PNG)
-8. error pada app.module.ts dupliket
-![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79433893-87db6580-7f82-11ea-82e8-3025e7ceb79f.jpeg)
+8. Membuat desain UI
+![3](https://user-images.githubusercontent.com/62318770/79523189-6c1fa000-8012-11ea-9671-31673c1e844b.PNG)
 9. BuatAlamat bukan tambah alamat
 ![WhatsApp Image 2020-04-08 at 04 53 11](https://user-images.githubusercontent.com/62318770/79434250-ef91b080-7f82-11ea-8f16-af8d4c440813.jpeg)
 
