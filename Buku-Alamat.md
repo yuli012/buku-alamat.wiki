@@ -48,7 +48,7 @@ Membuat List Menu
    > Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
      ![6 8](https://user-images.githubusercontent.com/62318770/79527196-d0932d00-801b-11ea-85b2-b4ca87576199.PNG)
 12. Dialog detail alamat
-     ![7 1](https://user-images.githubusercontent.com/62318770/79531756-1eae2d80-8028-11ea-88c1-39f506da67a8.PNG)
+![7 1](https://user-images.githubusercontent.com/62318770/79531756-1eae2d80-8028-11ea-88c1-39f506da67a8.PNG)
    > Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
      ![WhatsApp Image 2020-04-09 at 08 42 18](https://user-images.githubusercontent.com/62318770/79531780-2ec60d00-8028-11ea-8abd-c1d7a99d5b3b.jpeg)
    > Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
