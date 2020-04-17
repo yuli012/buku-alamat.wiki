@@ -28,6 +28,8 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
     ![5 1](https://user-images.githubusercontent.com/62318770/79524504-9030b080-8015-11ea-967b-4788ad6e3071.PNG)
    > Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
      ![5 2](https://user-images.githubusercontent.com/62318770/79524506-90c94700-8015-11ea-8c2a-3c89958485ea.PNG)
+Membuat List Menu
+
 
 
 
