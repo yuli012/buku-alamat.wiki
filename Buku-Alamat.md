@@ -46,6 +46,7 @@ Membuat List Menu
    > Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
      ![6 7](https://user-images.githubusercontent.com/62318770/79526876-1d2a3880-801b-11ea-9af3-775eff236314.PNG)
    > Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
+     ![6 8](https://user-images.githubusercontent.com/62318770/79527196-d0932d00-801b-11ea-85b2-b4ca87576199.PNG)
 
 
 
