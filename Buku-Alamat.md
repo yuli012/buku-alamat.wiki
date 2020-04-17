@@ -47,7 +47,11 @@ Membuat List Menu
      ![6 7](https://user-images.githubusercontent.com/62318770/79526876-1d2a3880-801b-11ea-9af3-775eff236314.PNG)
    > Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
      ![6 8](https://user-images.githubusercontent.com/62318770/79527196-d0932d00-801b-11ea-85b2-b4ca87576199.PNG)
-
+12. Dialog detail alamat
+   > Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
+   > Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+   > Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts. (Lihat langkah serupa pada bagian sebelum ini). Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+   > Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
 
 
 
