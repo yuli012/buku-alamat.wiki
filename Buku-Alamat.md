@@ -58,9 +58,13 @@ Membuat List Menu
    > Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
      ![7 5](https://user-images.githubusercontent.com/62318770/79532377-c2e4a400-8029-11ea-97d8-a9a555991194.PNG)
 Membuat Dialog Konfirmasi Hapus Data
+![8 1](https://user-images.githubusercontent.com/62318770/79533326-6fc02080-802c-11ea-98f8-3ae1366673a5.PNG)
    > membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+     ![8 2](https://user-images.githubusercontent.com/62318770/79533328-70f14d80-802c-11ea-9bc1-9156e5a37128.PNG)
    > Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
-   > tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+     ![8 4](https://user-images.githubusercontent.com/62318770/79533329-7189e400-802c-11ea-9ea9-e1a029d924c4.PNG)
    > menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. Kondisional if(result == 'true') pada tahap 4 adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi penghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui penghapusan data. Buka console (Ctrl+Shift+i) pada browser untuk memastikan bahwa semua berjalan benar. Jika terdapat output Menghapus data saat tombol YA, Hapus! maka semua benar-benar sudah benar.
+     ![8 5](https://user-images.githubusercontent.com/62318770/79533332-72bb1100-802c-11ea-9d9b-cbb5c66a8a38.PNG)
+   > tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
 
 
