@@ -16,10 +16,11 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
 ![3](https://user-images.githubusercontent.com/62318770/79523189-6c1fa000-8012-11ea-9671-31673c1e844b.PNG)
 9. Membuat Toolbar
    > Tambahkan CSS pada file app.component.css 
-
+     ![4 1](https://user-images.githubusercontent.com/62318770/79523888-0502eb00-8014-11ea-9820-b51c62b2616c.PNG)
    > Tambahkan modul komponen Button pada app.module.ts
-
+     ![4 2](https://user-images.githubusercontent.com/62318770/79523890-06341800-8014-11ea-8ba4-5b92d0e2b717.PNG)
    > Tambahkan button pada app.component.html didalam Toolbar
+     ![4 3](https://user-images.githubusercontent.com/62318770/79523892-06ccae80-8014-11ea-81f2-41384ccd8fd4.PNG)
 
 
 
