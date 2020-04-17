@@ -52,8 +52,15 @@ Membuat List Menu
    > Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
      ![WhatsApp Image 2020-04-09 at 08 42 18](https://user-images.githubusercontent.com/62318770/79531780-2ec60d00-8028-11ea-8abd-c1d7a99d5b3b.jpeg)
    > Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+     ![7 2](https://user-images.githubusercontent.com/62318770/79532373-c11ae080-8029-11ea-97ef-464215508bf3.PNG)
    > Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts. (Lihat langkah serupa pada bagian sebelum ini). Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+     ![7 3](https://user-images.githubusercontent.com/62318770/79532375-c24c0d80-8029-11ea-9a3d-3f4780d14933.PNG)
    > Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
-
+     ![7 5](https://user-images.githubusercontent.com/62318770/79532377-c2e4a400-8029-11ea-97d8-a9a555991194.PNG)
+Membuat Dialog Konfirmasi Hapus Data
+   > membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+   > Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+   > tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+   > menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. Kondisional if(result == 'true') pada tahap 4 adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi penghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui penghapusan data. Buka console (Ctrl+Shift+i) pada browser untuk memastikan bahwa semua berjalan benar. Jika terdapat output Menghapus data saat tombol YA, Hapus! maka semua benar-benar sudah benar.
 
 
