@@ -36,7 +36,6 @@ Membuat List Menu
    > Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.(gitbash)
 
    > Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
-
    > Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
 
    > Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
