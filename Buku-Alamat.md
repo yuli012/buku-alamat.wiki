@@ -155,15 +155,51 @@ Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan p
 File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
 
 Banyak kendala dalam pembuatan project buku alamat ini :
-![WhatsApp Image 2020-04-09 at 08 42 18](https://user-images.githubusercontent.com/62318770/79634191-da04be00-811d-11ea-8535-37985ca0b390.jpeg)
-![WhatsApp Image 2020-04-08 at 04 53 11](https://user-images.githubusercontent.com/62318770/79634196-df620880-811d-11ea-970e-957cc26663cf.jpeg)
-![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79634201-e1c46280-811d-11ea-8798-f2f5b110a2fa.jpeg)
-![WhatsApp Image 2020-04-06 at 04 57 00](https://user-images.githubusercontent.com/62318770/79634203-e38e2600-811d-11ea-8c03-d6095aec415e.jpeg)
-![WhatsApp Image 2020-04-06 at 04 37 45](https://user-images.githubusercontent.com/62318770/79634204-e426bc80-811d-11ea-8988-149d13d74369.jpeg)
-![WhatsApp Image 2020-04-06 at 04 36 37](https://user-images.githubusercontent.com/62318770/79634205-e557e980-811d-11ea-8208-031f7f8c58a3.jpeg)
-![WhatsApp Image 2020-04-06 at 02 45 43](https://user-images.githubusercontent.com/62318770/79634206-e6891680-811d-11ea-8eb7-bd59de954ada.jpeg)
-![WhatsApp Image 2020-04-08 at 03 52 40 - Copy](https://user-images.githubusercontent.com/62318770/79634208-e852da00-811d-11ea-94c3-a0302bec3f5f.jpeg)
-![WhatsApp Image 2020-04-06 at 04 57 00 - Copy](https://user-images.githubusercontent.com/62318770/79634209-ea1c9d80-811d-11ea-951f-83e7b4751e8b.jpeg)
-![WhatsApp Image 2020-04-06 at 04 37 45 - Copy](https://user-images.githubusercontent.com/62318770/79634211-eb4dca80-811d-11ea-9c78-24db75e39755.jpeg)
-![WhatsApp Image 2020-04-06 at 04 36 37 - Copy](https://user-images.githubusercontent.com/62318770/79634212-ec7ef780-811d-11ea-9741-c5a3fe6160d5.jpeg)
-![WhatsApp Image 2020-04-06 at 02 45 43 - Copy](https://user-images.githubusercontent.com/62318770/79634213-edb02480-811d-11ea-89cf-c4bd058329f0.jpeg)
+![WhatsApp Image 2020-04-14 at 07 08 35](https://user-images.githubusercontent.com/62318770/79635303-0b34bc80-8125-11ea-9319-af06be69e122.jpeg)
+👍 
+![WhatsApp Image 2020-04-14 at 07 06 45](https://user-images.githubusercontent.com/62318770/79635306-11c33400-8125-11ea-838b-8342be73d8a8.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 04 31 16](https://user-images.githubusercontent.com/62318770/79635309-14be2480-8125-11ea-9b5d-64d980c2f25f.jpeg)
+👍 
+![WhatsApp Image 2020-04-14 at 05 33 57](https://user-images.githubusercontent.com/62318770/79635313-17207e80-8125-11ea-8587-71c12fa00347.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 10 07 55](https://user-images.githubusercontent.com/62318770/79635318-18ea4200-8125-11ea-9a34-900a4bc51c2a.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 09 48 35](https://user-images.githubusercontent.com/62318770/79635320-1ab40580-8125-11ea-84fd-319713628565.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 04 03 35](https://user-images.githubusercontent.com/62318770/79635322-1be53280-8125-11ea-864e-564f5fa5ee80.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 03 59 02](https://user-images.githubusercontent.com/62318770/79635339-2bfd1200-8125-11ea-86c5-a3a457d80880.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 02 09 52](https://user-images.githubusercontent.com/62318770/79635344-30c1c600-8125-11ea-9a30-f8764e64f4e1.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 11 20 42](https://user-images.githubusercontent.com/62318770/79635365-4fc05800-8125-11ea-8f5c-59ebbd0982a6.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 11 06 38](https://user-images.githubusercontent.com/62318770/79635366-50f18500-8125-11ea-9502-93b88ec1bbfe.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 10 51 08](https://user-images.githubusercontent.com/62318770/79635368-518a1b80-8125-11ea-8a6e-ce6e5719ce14.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 10 41 42](https://user-images.githubusercontent.com/62318770/79635369-5222b200-8125-11ea-92d4-d7a6be58db8d.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 10 35 49](https://user-images.githubusercontent.com/62318770/79635370-53ec7580-8125-11ea-82cf-5ad5609f2e2b.jpeg)
+👍 
+![WhatsApp Image 2020-04-13 at 08 24 30](https://user-images.githubusercontent.com/62318770/79635375-58b12980-8125-11ea-9b3d-80e6f59d9708.jpeg)
+👍 
+![WhatsApp Image 2020-04-12 at 09 26 35](https://user-images.githubusercontent.com/62318770/79635377-5a7aed00-8125-11ea-8f55-c148902be5ad.jpeg)
+👍 
+![WhatsApp Image 2020-04-12 at 09 05 32](https://user-images.githubusercontent.com/62318770/79635379-5b138380-8125-11ea-8942-6d77169038b1.jpeg)
+👍 
+![WhatsApp Image 2020-04-12 at 08 42 16](https://user-images.githubusercontent.com/62318770/79635380-5bac1a00-8125-11ea-91cb-e12ee1b4ba4f.jpeg)
+👍 
+![WhatsApp Image 2020-04-12 at 08 38 28](https://user-images.githubusercontent.com/62318770/79635382-5bac1a00-8125-11ea-80f6-0f57b224c5bb.jpeg)
+👍 
+![WhatsApp Image 2020-04-12 at 08 26 52](https://user-images.githubusercontent.com/62318770/79635385-5d75dd80-8125-11ea-8b2b-13e69c0799c1.jpeg)
+👍 
+![WhatsApp Image 2020-04-12 at 08 25 01](https://user-images.githubusercontent.com/62318770/79635403-85654100-8125-11ea-8e39-27b3cd585c33.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 23 30 26](https://user-images.githubusercontent.com/62318770/79635404-86966e00-8125-11ea-8f4a-343a2a73526b.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 19 35 50](https://user-images.githubusercontent.com/62318770/79635405-86966e00-8125-11ea-913e-351ea8e484b8.jpeg)
+👍 
+![WhatsApp Image 2020-04-08 at 19 26 33](https://user-images.githubusercontent.com/62318770/79635406-872f0480-8125-11ea-89f0-14faf96f8cac.jpeg)
+
