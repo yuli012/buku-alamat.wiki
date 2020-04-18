@@ -1,4 +1,5 @@
 Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsional dasar CRUD (Create, Read, Update, Delete) data. Aplikasi Buku Alamat tersimpan dalam perangkat lokal dan dijalankan melalui aplikasi browser yang tersedia (Chrome, Mozila, Safari). Aplikasi tersebut akan berkomunikasi dengan data yang tersedia pada server melalui aplikasi PHP.
+(Yang belum ada ditambahkan)
 1. Pembuatan desain UI seperti tampilan adalah menggunakan komponen-komponen pada Material Desain. Pada kasus ini kita belum menggunakan skema otentikasi. Artinya, pengguna tidak memerlukan login terlebih dahulu untuk dapat menggunakan aplikasi.
 2. aktifin terlebih dahulu cmd kalian, bisa di cek di controll panel
 ![WhatsApp Image 2020-04-06 at 02 45 43](https://user-images.githubusercontent.com/62318770/79413872-007bfb00-7f5e-11ea-96e3-6dc3691db818.jpeg)
@@ -146,7 +147,9 @@ Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan p
 ![14 1](https://user-images.githubusercontent.com/62318770/79628559-d3af1b80-80f6-11ea-868b-b9fa1de958f9.PNG)
 20. Mendistribusikan Aplikasi ke Website
 > Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
-> Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
+![15 1](https://user-images.githubusercontent.com/62318770/79628648-b038a080-80f7-11ea-9866-c52ce837b791.PNG)
 > Perintah tersebut akan menciptakan folder dist pada proyek Angular.
+![15 2](https://user-images.githubusercontent.com/62318770/79628650-b29afa80-80f7-11ea-8cc4-f3874edd41b1.PNG)
 > File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
-> File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
+![15 3](https://user-images.githubusercontent.com/62318770/79628651-b3339100-80f7-11ea-9806-72e6df641b33.PNG)
+File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
