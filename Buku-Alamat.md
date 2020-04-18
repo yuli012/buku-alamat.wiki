@@ -144,3 +144,9 @@ Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan p
 ![14 2](https://user-images.githubusercontent.com/62318770/79628563-d7db3900-80f6-11ea-95aa-3062aa27b80f.PNG)
 > Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
 ![14 1](https://user-images.githubusercontent.com/62318770/79628559-d3af1b80-80f6-11ea-868b-b9fa1de958f9.PNG)
+20. Mendistribusikan Aplikasi ke Website
+> Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
+> Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
+> Perintah tersebut akan menciptakan folder dist pada proyek Angular.
+> File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+> File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
