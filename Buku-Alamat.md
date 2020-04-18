@@ -60,6 +60,7 @@ Membuat List Menu
 Membuat Dialog Konfirmasi Hapus Data
 ![8 1](https://user-images.githubusercontent.com/62318770/79533326-6fc02080-802c-11ea-98f8-3ae1366673a5.PNG)
    > membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+     ![WhatsApp Image 2020-04-09 at 08 42 18](https://user-images.githubusercontent.com/62318770/79625437-16182e80-80de-11ea-8ea3-7ff37c6d12b3.jpeg)
      ![8 1](https://user-images.githubusercontent.com/62318770/79533326-6fc02080-802c-11ea-98f8-3ae1366673a5.PNG)
    > Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
      ![8 2](https://user-images.githubusercontent.com/62318770/79533328-70f14d80-802c-11ea-9bc1-9156e5a37128.PNG)
@@ -67,4 +68,24 @@ Membuat Dialog Konfirmasi Hapus Data
      ![8 4](https://user-images.githubusercontent.com/62318770/79533329-7189e400-802c-11ea-9ea9-e1a029d924c4.PNG)
    > tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
      ![8 5](https://user-images.githubusercontent.com/62318770/79533332-72bb1100-802c-11ea-9d9b-cbb5c66a8a38.PNG)
+13. Membuat Dialog Edit Data
+14. Komunikasi Angular dengan Server
+15. Membuat API menggunakan Codeigniter
+Pada tahab ini anda sudah mempunya xampp untuk mengaktifkan Apache dan MySQL
+API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim.
+   > Instalasi Codeigniter
+     Framework PHP yang akan kita gunakan untuk membuat API adalah Codeigniter. Hal ini dipilih untuk memangkas beberapa proses yang harus dibangun jika menggunakan PHP yang dibangun dari awal. Ikuti langkah berikut untuk membuat API menggunakan Codeigniter.
+     Saya sarankan Anda menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
 
+Pastikan isi folder rest-api adalah seperti berikut ini:
+
+Mengatur koneksi HTTP Angular
+   > memasang modul HTTP pada app.module.ts
+   > Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
+   > Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Tuliskan kode berikut ini pada file api.service.ts.
+   > membuat fungsi pada api.service.ts
+   > memanggil data pada server melalui komponen app.component.ts
+   > Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Fungsi tersebut memanggil this.api yang sudah dibuat pada tahap 4. Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
+
+Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
+Gambar tersebut menunjukkan bahwa permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
