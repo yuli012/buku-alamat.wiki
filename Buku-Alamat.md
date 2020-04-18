@@ -141,5 +141,6 @@ Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan p
 ![13 4](https://user-images.githubusercontent.com/62318770/79628488-3eac2280-80f6-11ea-987b-43ac1148f944.PNG)
 19. Menghapus Data
 > Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
+![14 2](https://user-images.githubusercontent.com/62318770/79628563-d7db3900-80f6-11ea-95aa-3062aa27b80f.PNG)
 > Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
-
+![14 1](https://user-images.githubusercontent.com/62318770/79628559-d3af1b80-80f6-11ea-868b-b9fa1de958f9.PNG)
