@@ -108,7 +108,19 @@ Contoh API yang siap kita gunakan. Nama fungsi setelah tanda underscore (_) adal
 ![10 3](https://user-images.githubusercontent.com/62318770/79627479-6c409e00-80ed-11ea-8c45-9cd5b9c8d430.PNG)
 Menampilkan Data pada Aplikasi Angular
 > update file api.service.ts
+![11 1](https://user-images.githubusercontent.com/62318770/79627832-921b7200-80f0-11ea-9429-5db869f00e6e.PNG)
 > Update file app.component.ts.
+![11 2](https://user-images.githubusercontent.com/62318770/79627833-95166280-80f0-11ea-8fcb-bad0577cfe84.PNG)
 > Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.
+![11 3](https://user-images.githubusercontent.com/62318770/79627834-95aef900-80f0-11ea-9204-dd013ccad4b7.PNG)
 > update file app.component.html
+![11 4](https://user-images.githubusercontent.com/62318770/79627836-96478f80-80f0-11ea-96e8-b85211a6f580.PNG)
 > Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server. Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil pada list yang sudah dibuat.
+![11 5](https://user-images.githubusercontent.com/62318770/79627837-96e02600-80f0-11ea-83bd-3d4021f9a108.PNG)
+17. Menambahkan Data Baru
+>  buka kembali file api.service.ts
+Fungsi simpan(data) akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
+> buka file app.component.ts
+> buka file detail-alamat.component.ts dan sesuaikan kode
+> buka file detail-alamat.component.html dan sesuaikan kode
+{{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
