@@ -153,3 +153,5 @@ Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan p
 > File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
 ![15 3](https://user-images.githubusercontent.com/62318770/79628651-b3339100-80f7-11ea-9806-72e6df641b33.PNG)
 File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
+
+Banyak kendala dalam pembuatan project buku alamat ini :
