@@ -100,8 +100,15 @@ Gambar tersebut menunjukkan bahwa permintaan data dari aplikasi Angular sudah be
 embuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
 ![10 1](https://user-images.githubusercontent.com/62318770/79627476-68148080-80ed-11ea-9170-62a5abcd9ade.PNG)
 > Membuat data
+![10 4](https://user-images.githubusercontent.com/62318770/79627518-ce999e80-80ed-11ea-9658-9d69d08d7a93.PNG)
 > Setelah itu, kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
 ![10 2](https://user-images.githubusercontent.com/62318770/79627478-6ba80780-80ed-11ea-9bbe-7163f4b110f0.PNG)
 > Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
 Contoh API yang siap kita gunakan. Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url http://localhost/rest-api/index.php/api/data dengan metode GET. Segmen api merupakan nama file pada controller (Api.php) dan segmen data adalah nama fungsi pada class Api. Pola yang sama berlaku untuk metode HTTP POST, PUT, dan DELETE.
 ![10 3](https://user-images.githubusercontent.com/62318770/79627479-6c409e00-80ed-11ea-8c45-9cd5b9c8d430.PNG)
+Menampilkan Data pada Aplikasi Angular
+> update file api.service.ts
+> Update file app.component.ts.
+> Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.
+> update file app.component.html
+> Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server. Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil pada list yang sudah dibuat.
