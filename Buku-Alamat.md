@@ -131,7 +131,15 @@ Fungsi simpan(data) akan mengirimkan data ke server dengan metode POST. Data ter
 18. Memperbarui Data
 Untuk memperbarui data, kita akan menggunakan desain UI yang sama dengan fungsi penambahan data. Kita akan melakukan modifikasi pada file tambah-alamat.component.ts sehingga dapat berfungsi juga untuk melakukan pembaruan data. Lakukan langkah berikut:
 > buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+![13 1](https://user-images.githubusercontent.com/62318770/79628484-394ed800-80f6-11ea-8a31-b65c81a60aa6.PNG)
 > sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
 Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan pada formulir. Proses ini mirip dengan prosedur untuk menampilkan detail data yang sudah dibahas pada bagian sebelum ini.
+![13 2](https://user-images.githubusercontent.com/62318770/79628486-3d7af580-80f6-11ea-8fd8-9b5c4c1a7ea4.PNG)
 > sesuaikan file tambah-alamat.component.ts
+![13 3](https://user-images.githubusercontent.com/62318770/79628487-3e138c00-80f6-11ea-9bb4-0d6fe9e03fd4.PNG)
 > Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts. Kondisional if(data.id == undefined) pada fungsi simpan(data) adalah untuk membedakan fungsu tambah baru atau pembaruan data. Jika variabel data tidak memiliki atribut id maka berarti formulir tersebut adalah formulir baru. Oleh sebab itu perintah yang diberikan adalah perintah penambahan data baru.
+![13 4](https://user-images.githubusercontent.com/62318770/79628488-3eac2280-80f6-11ea-987b-43ac1148f944.PNG)
+19. Menghapus Data
+> Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
+> Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+
