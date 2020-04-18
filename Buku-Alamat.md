@@ -120,7 +120,11 @@ Menampilkan Data pada Aplikasi Angular
 17. Menambahkan Data Baru
 >  buka kembali file api.service.ts
 Fungsi simpan(data) akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
+![12 1](https://user-images.githubusercontent.com/62318770/79628114-0eaf5000-80f3-11ea-9d95-844532b63896.PNG)
 > buka file app.component.ts
+![12 2](https://user-images.githubusercontent.com/62318770/79628115-12db6d80-80f3-11ea-8b14-bfa1bd133a01.PNG)
 > buka file detail-alamat.component.ts dan sesuaikan kode
+![12 3](https://user-images.githubusercontent.com/62318770/79628116-13740400-80f3-11ea-86e9-5f8939868648.PNG)
 > buka file detail-alamat.component.html dan sesuaikan kode
 {{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
+![12 4](https://user-images.githubusercontent.com/62318770/79628117-140c9a80-80f3-11ea-9f17-32933b95f6df.PNG)
