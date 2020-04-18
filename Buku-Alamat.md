@@ -155,3 +155,15 @@ Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan p
 File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
 
 Banyak kendala dalam pembuatan project buku alamat ini :
+![WhatsApp Image 2020-04-09 at 08 42 18](https://user-images.githubusercontent.com/62318770/79634191-da04be00-811d-11ea-8535-37985ca0b390.jpeg)
+![WhatsApp Image 2020-04-08 at 04 53 11](https://user-images.githubusercontent.com/62318770/79634196-df620880-811d-11ea-970e-957cc26663cf.jpeg)
+![WhatsApp Image 2020-04-08 at 03 52 40](https://user-images.githubusercontent.com/62318770/79634201-e1c46280-811d-11ea-8798-f2f5b110a2fa.jpeg)
+![WhatsApp Image 2020-04-06 at 04 57 00](https://user-images.githubusercontent.com/62318770/79634203-e38e2600-811d-11ea-8c03-d6095aec415e.jpeg)
+![WhatsApp Image 2020-04-06 at 04 37 45](https://user-images.githubusercontent.com/62318770/79634204-e426bc80-811d-11ea-8988-149d13d74369.jpeg)
+![WhatsApp Image 2020-04-06 at 04 36 37](https://user-images.githubusercontent.com/62318770/79634205-e557e980-811d-11ea-8208-031f7f8c58a3.jpeg)
+![WhatsApp Image 2020-04-06 at 02 45 43](https://user-images.githubusercontent.com/62318770/79634206-e6891680-811d-11ea-8eb7-bd59de954ada.jpeg)
+![WhatsApp Image 2020-04-08 at 03 52 40 - Copy](https://user-images.githubusercontent.com/62318770/79634208-e852da00-811d-11ea-94c3-a0302bec3f5f.jpeg)
+![WhatsApp Image 2020-04-06 at 04 57 00 - Copy](https://user-images.githubusercontent.com/62318770/79634209-ea1c9d80-811d-11ea-951f-83e7b4751e8b.jpeg)
+![WhatsApp Image 2020-04-06 at 04 37 45 - Copy](https://user-images.githubusercontent.com/62318770/79634211-eb4dca80-811d-11ea-9c78-24db75e39755.jpeg)
+![WhatsApp Image 2020-04-06 at 04 36 37 - Copy](https://user-images.githubusercontent.com/62318770/79634212-ec7ef780-811d-11ea-9741-c5a3fe6160d5.jpeg)
+![WhatsApp Image 2020-04-06 at 02 45 43 - Copy](https://user-images.githubusercontent.com/62318770/79634213-edb02480-811d-11ea-89cf-c4bd058329f0.jpeg)
