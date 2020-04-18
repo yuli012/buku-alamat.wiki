@@ -76,15 +76,20 @@ API (Application Programming Interface) ini digunakan untuk media komunikasi ant
    > Instalasi Codeigniter
      Framework PHP yang akan kita gunakan untuk membuat API adalah Codeigniter. Hal ini dipilih untuk memangkas beberapa proses yang harus dibangun jika menggunakan PHP yang dibangun dari awal. Ikuti langkah berikut untuk membuat API menggunakan Codeigniter.
      Saya sarankan Anda menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
-
+![9 1](https://user-images.githubusercontent.com/62318770/79626949-37324c80-80e9-11ea-87d8-35da01e5d03f.PNG)
 Pastikan isi folder rest-api adalah seperti berikut ini:
-
+![9 2](https://user-images.githubusercontent.com/62318770/79626953-38fc1000-80e9-11ea-812c-e2718a7180de.PNG)
 Mengatur koneksi HTTP Angular
    > memasang modul HTTP pada app.module.ts
+     ![9 3](https://user-images.githubusercontent.com/62318770/79626960-3dc0c400-80e9-11ea-8f2d-ba823925b26f.PNG)
    > Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
+     ![9 4](https://user-images.githubusercontent.com/62318770/79626961-3e595a80-80e9-11ea-91a0-69d4945c32f8.PNG)
    > Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Tuliskan kode berikut ini pada file api.service.ts.
+     ![9 5](https://user-images.githubusercontent.com/62318770/79626965-4b764980-80e9-11ea-844a-81f00b40c4b9.PNG)
    > membuat fungsi pada api.service.ts
+     ![9 6](https://user-images.githubusercontent.com/62318770/79626968-4d400d00-80e9-11ea-81fd-4919ec88d3f0.PNG)
    > memanggil data pada server melalui komponen app.component.ts
+     ![9 7](https://user-images.githubusercontent.com/62318770/79626971-4e713a00-80e9-11ea-9800-4c2da1d658c3.PNG)
    > Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Fungsi tersebut memanggil this.api yang sudah dibuat pada tahap 4. Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
 
 Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
